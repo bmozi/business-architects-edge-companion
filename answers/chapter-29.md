@@ -66,3 +66,8 @@ Inspect at least two connected artifacts, such as the value-stage cross-map and 
 Retain the old memo/revision as history, mark the invalid assumption and reopen its funding/release decision with the actual authorities. If the memo never led to exposure, do not invent recipients to correct. If real exposure were discovered, authorized operations would investigate and manage its consequences. No acceptance date is supplied; leave it unknown.
 
 Score 2 each for identifying invalid permission; distinguishing revision from acceptance; two consequential impact links; rightful owners and retained history; a useful transfer objection or justified refusal to merge. Total 10. Feedback on “merge both status capabilities”: ask which produces the decision and which explains it. Similar labels do not erase distinct authority. Feedback on “buy a repository”: ask whether a controlled file and clear maintainer could support this bounded decision.
+
+
+## Architectural direction connection — teaching guidance
+
+The added dependency analysis passage connects a desired future ability to evidence about current work and a feasible next commitment. Ask the learner to distinguish an artifact produced, a decision changed, and an observed result. The Harbor material supplies no new historical findings, approvals, capacity, funding or measured benefit. Reward investigation and revision of the future target as well as execution toward it; a simpler or non-AI route can be the strongest answer. Existing exercise arithmetic and scoring remain unchanged.

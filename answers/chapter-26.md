@@ -80,3 +80,8 @@ The shared receiving route may constrain several stages; improving S2 answer spe
 Distinguish the learner's repeated channel interactions from the organization's value delivery; a process supplies detailed work/return rules. An owned unresolved path can be an explicit bounded disposition without implying satisfaction or completion of the whole learner outcome. Policy/Admissions/Support must challenge these proposed boundaries.
 
 Score 2 each for three justified link repairs as a group; a meaningful shared dependency and changed decision; journey/value-stream/process distinction; no invented performance or authority; coherent levels/decomposition. Total 10. Feedback on a fully filled matrix: ask what decision each additional mark changes and what source sentence supports it. Transfer full credit requires two stage links and a receiver's substantive challenge.
+
+
+## Architectural direction connection — teaching guidance
+
+The added capability planning passage connects a desired future ability to evidence about current work and a feasible next commitment. Ask the learner to distinguish an artifact produced, a decision changed, and an observed result. The Harbor material supplies no new historical findings, approvals, capacity, funding or measured benefit. Reward investigation and revision of the future target as well as execution toward it; a simpler or non-AI route can be the strongest answer. Existing exercise arithmetic and scoring remain unchanged.

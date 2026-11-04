@@ -8,3 +8,8 @@ Award 2 each for an explicit business outcome and affected population; operation
 
 ## Instructor boundary
 All exercise counts are synthetic and independent of other chapter datasets. No Harbor pilot or learner study was run. This key is separate from reader prose; it is not evidence of pedagogy tested with learners.
+
+
+## Architectural direction connection — teaching guidance
+
+The added contribution measurement passage connects a desired future ability to evidence about current work and a feasible next commitment. Ask the learner to distinguish an artifact produced, a decision changed, and an observed result. The Harbor material supplies no new historical findings, approvals, capacity, funding or measured benefit. Reward investigation and revision of the future target as well as execution toward it; a simpler or non-AI route can be the strongest answer. Existing exercise arithmetic and scoring remain unchanged.

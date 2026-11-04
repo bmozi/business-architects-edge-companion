@@ -79,3 +79,8 @@ A defensible simpler offer is scheduled maintenance with explicit covered equipm
 Share entitlement and equipment identity meanings where the regions need consistent promises. Permit local dispatch schedules where travel/skills differ, with required handoff/interoperability checks. Other choices earn credit if their operating consequence and authority are clear. A common platform does not require identical local policy, and local autonomy does not justify contradictory accepted entitlement.
 
 Score 2 each for arithmetic/contribution boundary; customer/offering/funding explanation; operational capacity and supplier acceptance; justified simpler alternative and evidence gate; shared/local distinction. Total 10. Common errors: treating $100 as profit, assuming a dispatch assistant supplies technicians, inferring demand from the sponsor's enthusiasm, or counting a parts vendor as committed because it appears in a map. Transfer may use a mission-funded service; revenue need not be a sale to the beneficiary.
+
+
+## Architectural direction connection — teaching guidance
+
+The added strategy-to-execution alignment passage connects a desired future ability to evidence about current work and a feasible next commitment. Ask the learner to distinguish an artifact produced, a decision changed, and an observed result. The Harbor material supplies no new historical findings, approvals, capacity, funding or measured benefit. Reward investigation and revision of the future target as well as execution toward it; a simpler or non-AI route can be the strongest answer. Existing exercise arithmetic and scoring remain unchanged.

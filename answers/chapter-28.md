@@ -69,3 +69,8 @@ A valid reduced-capacity recommendation is R+C if the preference problem merits 
 A and B might both claim the same repeat contacts avoided for the same population/period. Keep the comparator and benefit owner explicit; do not add overlapping projected saved hours. Charge E once in a union. If each consumer needs distinct integration, keep those real costs separate rather than assuming sharing makes them free. A ranked list is not a feasible portfolio.
 
 Score 2 each for three-resource arithmetic; mandatory/dependency closure; feasible reduced-capacity combinations; strategy/evidence-aware choice; single counting of shared costs/benefits; revised authority/sequence and deferred consequence. Total 12. Common errors: leave out E, fund E twice, substitute spare money for unavailable Policy, cut a review day without a changed scope/acceptance, or declare the largest feasible spend the optimum. The offline checker enumerates the entire finite packet but supplies no strategy ranking.
+
+
+## Architectural direction connection — teaching guidance
+
+The added investment prioritization passage connects a desired future ability to evidence about current work and a feasible next commitment. Ask the learner to distinguish an artifact produced, a decision changed, and an observed result. The Harbor material supplies no new historical findings, approvals, capacity, funding or measured benefit. Reward investigation and revision of the future target as well as execution toward it; a simpler or non-AI route can be the strongest answer. Existing exercise arithmetic and scoring remain unchanged.

@@ -29,3 +29,8 @@ The charter is ready for a first discussion when a receiving stakeholder can exp
 ## Facilitation
 
 Ask learners whether speed, correctness, safe escalation, or completion is being measured. Ask what an informed Operations colleague would challenge. Let a well-supported simpler or non-AI solution earn full credit. Keep student feedback respectful; assess the reasoning rather than confidence or agreement with the instructor.
+
+
+## Architectural direction connection — teaching guidance
+
+The added purpose passage connects a desired future ability to evidence about current work and a feasible next commitment. Ask the learner to distinguish an artifact produced, a decision changed, and an observed result. The Harbor material supplies no new historical findings, approvals, capacity, funding or measured benefit. Reward investigation and revision of the future target as well as execution toward it; a simpler or non-AI route can be the strongest answer. Existing exercise arithmetic and scoring remain unchanged.

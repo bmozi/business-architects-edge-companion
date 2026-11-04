@@ -18,3 +18,13 @@ An information view can expose receipt being mistaken for satisfaction; an organ
 ## Portfolio and offering challenge: answer guidance
 
 A valid added sentence is: “Revise the combined scope or sequence with the actual resource owner before promising the dependent initiative; preserve the accepted truthful-guidance and human-help service while the portfolio authority chooses which discretionary work waits.” Budget approval does not increase a particular reviewer's available time or delegate their policy authority. An alternative may secure an actual authorized reallocation, with displaced work named. Reward a clear customer/beneficiary promise linked to sustainable operation and a boundary between source definitions, acceptance and actual observed performance. Do not import the separate maintenance-provider or quarterly packet numbers into Harbor. This extension supplements the existing rubric rather than converting the total into a certification claim.
+
+
+## Past, present, future and transition challenge — worked answer
+
+1. Historical question: Why does the existing process separate document receipt from review, and what useful purpose do current workarounds protect? The packet supplies no historical finding.
+2. Present: The synthetic packet shows mixed comprehension and deteriorating handoff acceptance; it establishes neither a start-rate effect nor accepted receiving capacity.
+3. Future: Learners receive truthful, current guidance and can reach an authorized person through an owned, usable route. An AI platform is optional.
+4. First commitment: Propose Policy-approved static wording and assessment of an accessible receiving route; ask Policy, Support, Security and operating/release owners for their actual decisions and resource needs. Revise scope if the route cannot be carried, or stop AI expansion if the simpler repair meets the need.
+
+An acceptable alternative is retaining the permitted current path while repairing wording and resolving the missing receiving commitment. A separately justified bounded staff-review evaluation is also possible; no autonomous action follows. Assess whether the first increment advances the stated future, who owns maintaining target/roadmap coherence, which decisions remain with other authorities, and what evidence changes the recommendation. Do not mistake a historical question for a discovered fact. This extension supplements the existing rubric and is not independent learner validation.
