@@ -51,3 +51,12 @@ python3 scripts/check_archimate_teaching.py
 ```
 
 Both use only Python’s standard library. The checks cover selected model rules and exercise expectations; they do not grade your judgment or certify general standards conformance. No model-rendering build tools are included in this companion.
+
+## Citation and corrections
+
+Use [CITATION.cff](CITATION.cff) to attribute this companion, and record the
+commit or release you actually used. Citation information does not change the
+existing licensing terms, book edition, or evidence status of these materials.
+Report corrections through the repository’s [Issues](https://github.com/bmozi/business-architects-edge-companion/issues)
+with the affected file, expected result, actual result, and a safe example. Do
+not include credentials, confidential material, or personal records.
