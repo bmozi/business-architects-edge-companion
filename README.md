@@ -4,6 +4,8 @@ Companion worksheets and worked technical fixtures for John Briggs's *The Busine
 
 Harbor Learning and all records, people, costs, metrics, and systems in these files are fictional teaching examples. These files are not production configurations or evidence of results at any real institution.
 
+[Ask Your AI Coach](coach-lab.md) · Choose one case by chapter and open the answer when you’re ready.
+
 ## Worked answers and decision templates
 
 The [chapter answer guide](answers/README.md) covers all 32 reader chapters. Attempt the paper exercise before opening its answer. The [decision templates](templates/README.md) provide fifteen reusable worksheets with fictional filled examples for your decision dossier, from the first outcome charter through a capstone recommendation and career evidence.
