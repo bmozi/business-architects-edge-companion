@@ -1,25 +1,25 @@
 openapi: 3.2.1
 info:
-  title: Harbor R7 receipt and proposed staff-draft API
+  title: Quarry R7 receipt and proposed staff-draft API
   version: 0.1.0-proposed
   description: >-
     Fictional teaching contract only. Receipt is not requirement satisfaction.
     The staff-draft POST is not approved or available to the existing assistant.
 servers:
-  - url: https://api.harbor.example
+  - url: https://api.quarry.example
 security:
   - BearerAuth: []
 paths:
-  /v1/learners/{learnerId}/requirements/R7/receipt:
+  /v1/shippers/{shipperId}/requirements/R7/receipt:
     get:
       operationId: getR7Receipt
-      summary: Read one authorized learner's R7 document receipt state
+      summary: Read one authorized shipper's R7 document receipt state
       description: Does not determine requirement satisfaction.
       parameters:
-        - name: learnerId
+        - name: shipperId
           in: path
           required: true
-          schema: {type: string, pattern: '^lrn_[A-Za-z0-9]+$'}
+          schema: {type: string, pattern: '^shp_[A-Za-z0-9]+$'}
       responses:
         '200':
           description: Authorized receipt view, not a satisfaction decision
@@ -30,7 +30,7 @@ paths:
             application/json:
               schema: {$ref: '#/components/schemas/ReceiptView'}
               example:
-                learnerId: lrn_042
+                shipperId: shp_042
                 requirement: R7
                 receiptStatus: RECEIVED_FOR_REVIEW
                 receiptEventId: rev_108
@@ -43,11 +43,11 @@ paths:
   /v1/staff/r7-explanation-drafts:
     post:
       operationId: createR7ReviewDraft
-      summary: Propose a staff-review draft; no learner-facing effect
+      summary: Propose a staff-review draft; no shipper-facing effect
       description: >-
         Hypothetical future staff-client operation only. Not available to the
         existing AI assistant. Idempotency-Key is scoped to principal and route.
-        Recheck current learner-specific permission before replay or lookup; retain
+        Recheck current shipper-specific permission before replay or lookup; retain
         deduplication history when access is revoked. Same key and identical body
         replays the stored result within a published
         retention window; changed body conflicts. After expiry, reconcile by
@@ -85,7 +85,7 @@ paths:
     get:
       operationId: reconcileR7Draft
       summary: Reconcile a staff client's prior draft operation
-      description: Same authorized principal and permitted learner relationship required.
+      description: Same authorized principal and permitted shipper relationship required.
       parameters:
         - name: operationId
           in: path
@@ -108,9 +108,9 @@ components:
     ReceiptView:
       type: object
       additionalProperties: false
-      required: [learnerId, requirement, receiptStatus, receiptEventId, policyVersion, observedAt]
+      required: [shipperId, requirement, receiptStatus, receiptEventId, policyVersion, observedAt]
       properties:
-        learnerId: {type: string}
+        shipperId: {type: string}
         requirement: {type: string, const: R7}
         receiptStatus: {type: string, enum: [RECEIVED_FOR_REVIEW]}
         receiptEventId: {type: string}
@@ -119,10 +119,10 @@ components:
     DraftRequest:
       type: object
       additionalProperties: false
-      required: [operationId, learnerId, receiptEventId, policyVersion, draftText]
+      required: [operationId, shipperId, receiptEventId, policyVersion, draftText]
       properties:
         operationId: {type: string, minLength: 8, maxLength: 128}
-        learnerId: {type: string, pattern: '^lrn_[A-Za-z0-9]+$'}
+        shipperId: {type: string, pattern: '^shp_[A-Za-z0-9]+$'}
         receiptEventId: {type: string}
         policyVersion: {type: string}
         draftText: {type: string, minLength: 1, maxLength: 2000}
@@ -150,7 +150,7 @@ components:
       content:
         application/problem+json:
           schema: {$ref: '#/components/schemas/Problem'}
-          example: {type: 'https://api.harbor.example/problems/invalid-request', title: Invalid request, status: 400, code: INVALID_REQUEST}
+          example: {type: 'https://api.quarry.example/problems/invalid-request', title: Invalid request, status: 400, code: INVALID_REQUEST}
     Unauthenticated:
       description: Authentication is required
       headers:
@@ -159,7 +159,7 @@ components:
       content:
         application/problem+json:
           schema: {$ref: '#/components/schemas/Problem'}
-          example: {type: 'https://api.harbor.example/problems/unauthenticated', title: Authentication required, status: 401, code: UNAUTHENTICATED}
+          example: {type: 'https://api.quarry.example/problems/unauthenticated', title: Authentication required, status: 401, code: UNAUTHENTICATED}
     Forbidden:
       description: Authenticated principal lacks permission for this operation
       content:
@@ -170,13 +170,13 @@ components:
       content:
         application/problem+json:
           schema: {$ref: '#/components/schemas/Problem'}
-          example: {type: 'https://api.harbor.example/problems/not-found', title: Not found, status: 404, code: NOT_VISIBLE}
+          example: {type: 'https://api.quarry.example/problems/not-found', title: Not found, status: 404, code: NOT_VISIBLE}
     Conflict:
       description: Same idempotency key with a different request fingerprint
       content:
         application/problem+json:
           schema: {$ref: '#/components/schemas/Problem'}
-          example: {type: 'https://api.harbor.example/problems/operation-conflict', title: Operation conflict, status: 409, code: OPERATION_CONFLICT}
+          example: {type: 'https://api.quarry.example/problems/operation-conflict', title: Operation conflict, status: 409, code: OPERATION_CONFLICT}
     RateLimited:
       description: Request rate limit reached
       headers:

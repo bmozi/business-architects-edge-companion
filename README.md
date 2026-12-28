@@ -2,7 +2,7 @@
 
 Companion worksheets and worked technical fixtures for John Briggs's *The Business Architect’s Edge: Connecting AI, Engineering, and Business Outcomes*.
 
-Harbor Learning and all records, people, costs, metrics, and systems in these files are fictional teaching examples. These files are not production configurations or evidence of results at any real institution.
+Alder Quay Consulting, its seven clients (including Harbor Learning) and all records, people, costs, metrics, and systems in these files are fictional teaching examples. The API, mapping and event examples use the client names from their book chapters: Quarry Freight shippers and Linden Stores customers. The answer guides and coach lab still use the Harbor Learning version of the test. These files are not production configurations or evidence of results at any real institution.
 
 [Ask Your AI Coach](coach-lab.md) · Choose one case by chapter and open the answer when you’re ready.
 
@@ -35,7 +35,7 @@ Use the printed chapter numbers below. Filenames such as `ch09` preserve authori
 | 22 — Microservices | [Boundary worksheet](examples/ch11-boundary-decision.csv) | Ownership of facts and effects |
 | 23 — Distributed failure | [Recovery card](examples/ch12-recovery-card.csv) | Ambiguous dispatch and replay |
 | 24 — Events | [Event fixture](examples/ch13-r7-events.json), [consumer decisions](examples/ch13-consumer-decisions.csv) | Order, duplicates, unknown versions and business meaning |
-| 25 — Recovery | [Recovery ledger](examples/ch14-recovery-ledger.csv) | View repair without learner-facing effects |
+| 25 — Recovery | [Recovery ledger](examples/ch14-recovery-ledger.csv) | View repair without customer-facing effects |
 
 Run the optional offline checks with Python 3: `python3 scripts/check_resources.py`. No dependencies, account, cloud service or credentials are required. This checks supplied fixtures and arithmetic, not your decision quality or a live integration.
 
